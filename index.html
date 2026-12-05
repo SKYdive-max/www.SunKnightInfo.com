@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medieval Knights and Castles</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7ecd2;color:#222}
+header{background:#7d2222;color:#fff;text-align:center;padding:28px 12px 18px}
+header h1{margin:0;font-family:Georgia,serif;font-size:38px;letter-spacing:.5px}
+header p{margin:8px 0 0;opacity:.9}
+.gold{height:5px;background:#e8b93a}
+.hero{position:relative} .hero img{width:100%;height:340px;object-fit:cover;display:block}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;text-align:center;color:#fff;background:rgba(0,0,0,.35);padding:10px;font-size:18px}
+.shield{max-width:760px;margin:26px auto 10px;background:#a83232;color:#fff;text-align:center;padding:26px 16px 34px;border-radius:0 0 140px 140px}
+.shield h2{margin:0;font-size:30px} .shield p{margin:8px 0 0;opacity:.95}
+.cards{max-width:900px;margin:10px auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:18px}
+.card{background:#fff;border:2px solid #7d2222;cursor:pointer;text-align:center;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card h3{color:#7d2222;margin:14px 0 4px;font-size:24px} .card p{margin:0 12px 16px;color:#444}
+.page{max-width:820px;margin:20px auto;background:#fff8e7;padding:22px}
+.page img{width:100%;max-height:420px;object-fit:cover}
+.cap{font-size:14px;color:#666} .box{border:1px solid #7d2222;background:#fff;padding:14px;margin:14px 0}
+button{background:#7d2222;color:#fff;border:none;padding:10px 16px;cursor:pointer;font-size:16px}
+footer{text-align:center;padding:22px;color:#666}
+@media(max-width:600px){.cards{grid-template-columns:1fr} header h1{font-size:30px} .hero img{height:220px}}
+</style></head><body>
+<div id="home">
+<header><h1>Medieval Knights and Castles</h1><p>www.SunKnightInfo.com</p></header><div class="gold"></div>
+<div class="hero"><img src="castle.jpg"><div class="cap">Welcome to Medieval Knights and Castles</div></div>
+<div class="shield"><h2>What would you like to know about?</h2><p>Choose a topic below</p></div>
+<div class="cards">
+<div class="card" onclick="show('knights')"><img src="armour.jpg"><h3>Knights</h3><p>Armour, weapons, training and tournaments</p></div>
+<div class="card" onclick="show('castles')"><img src="castle.jpg"><h3>Castles</h3><p>Why castles were built and what they needed</p></div>
+<div class="card" onclick="show('defence')"><img src="ram.jpg"><h3>Defence &amp; Offence</h3><p>How castles were attacked and defended</p></div>
+<div class="card" onclick="show('daily')"><img src="village.jpg"><h3>Daily Life</h3><p>Peasant life, knight life and lord life</p></div>
+</div><footer>www.SunKnightInfo.com</footer></div>
+
+<section class="page" id="knights" style="display:none"><button onclick="show('home')">← Back to Homepage</button>
+<h2>Knights</h2><p>In the Middle Ages, knights were soldiers on horses. They protected their lord and fought in wars and tournaments.</p>
+<h3>Armour</h3><p>Knights wore armour made of metal. It protected their head, body, arms and legs. Armour was heavy, so knights had to be strong.</p>
+<h3>Weapons</h3><p>Knights used swords, shields and lances. A lance was a long pole for jousting. A shield protected them from arrows and swords.</p>
+<h3>Training and Tournaments</h3><p>First a boy was a page. Next he became a squire and helped a knight. Finally he became a knight himself. Knights also fought in tournaments. In jousting, two knights rode towards each other with lances. In a melee, many knights fought together. The purpose was to train for war and to win honour.</p>
+<img src="armour.jpg"><p class="cap">Real armour in a museum. Knights wore metal armour to protect them.</p>
+<img src="joust.jpg"><p class="cap">A real jousting reenactment at Arundel Castle. Two knights meet with lances.</p>
+<div class="box"><b>Did You Know?</b><p>Winners of a tournament could win a horse, armour and money!</p></div>
+<div class="box"><h3>Quiz</h3><p><b>What is jousting?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">Two knights on horses ride towards each other and try to hit each other with a lance.</span></p><p><b>What is a melee?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">A tournament where many knights fight together.</span></p><p><b>Why did knights train?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">To be ready for war and to win honour.</span></p></div>
+<div class="box"><h3>Glossary</h3><ul><li><b>armour:</b> Metal clothes that protected a knight.</li><li><b>jousting:</b> A fight between two knights on horses with lances.</li><li><b>melee:</b> A fight with many knights together.</li><li><b>lance:</b> A long pole for jousting.</li><li><b>squire:</b> A young man who helped a knight and learned to become one.</li></ul></div></section>
+
+<section class="page" id="castles" style="display:none"><button onclick="show('home')">← Back to Homepage</button>
+<h2>Castles</h2><p>In the Middle Ages, castles were homes and fortresses. Lords lived there, and people were protected there in war.</p>
+<h3>Why castles were built</h3><p>Castles were built to protect people and land. The purpose was to keep enemies out. This was important because there were many wars.</p>
+<h3>What a castle needed</h3><p>A castle needed high stone walls, towers, a gate, water and food. It also needed a moat, a deep ditch with water, and a drawbridge that could be pulled up.</p>
+<h3>Life inside</h3><p>While soldiers guarded the walls, people inside cooked, worked and slept. As a result, a castle could survive a long siege if it had enough food and water.</p>
+<img src="castle.jpg"><p class="cap">Bodiam Castle in England. A stone castle with towers and a moat.</p>
+<img src="ram.jpg"><p class="cap">A real battering ram. Attackers used it to break castle gates.</p>
+<div class="box"><b>Did You Know?</b><p>Some castles had toilets that went straight out of the wall!</p></div>
+<div class="box"><h3>Quiz</h3><p><b>What was a moat?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">A deep ditch, often with water, around a castle.</span></p><p><b>What was a drawbridge?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">A bridge that could be pulled up to close the castle.</span></p><p><b>Why were castles important?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">They protected people, land and food in war.</span></p></div>
+<div class="box"><h3>Glossary</h3><ul><li><b>castle:</b> A big stone home and fortress for a lord.</li><li><b>moat:</b> A deep ditch, often with water, around a castle.</li><li><b>drawbridge:</b> A bridge that can be pulled up.</li><li><b>tower:</b> A tall part of a castle to look out from.</li><li><b>gate:</b> The entrance to a castle.</li></ul></div></section>
+
+<section class="page" id="defence" style="display:none"><button onclick="show('home')">← Back to Homepage</button>
+<h2>Defence &amp; Offence</h2><p>Attackers wanted to take a castle. Defenders wanted to keep it. Both sides had plans.</p>
+<h3>Defence tactics</h3><p>Defenders used high walls, towers and a moat. They shot arrows from the walls and dropped stones. They closed the gate and pulled up the drawbridge.</p>
+<h3>Offence tactics</h3><p>First attackers surrounded the castle in a siege and blocked food. Next they used battering rams to break the gate and catapults to throw stones. Finally some tried to climb the walls with ladders.</p>
+<h3>Roles</h3><p>While knights fought, archers shot arrows and soldiers guarded the gate. As a result, many sieges failed because defenders had high walls, food and water.</p>
+<img src="ram.jpg"><p class="cap">A real battering ram. Attackers used it to break castle gates.</p>
+<img src="castle.jpg"><p class="cap">Bodiam Castle. Its high walls and moat made it hard to attack.</p>
+<div class="box"><b>Did You Know?</b><p>Some sieges lasted for months, so attackers sometimes ran out of food first!</p></div>
+<div class="box"><h3>Quiz</h3><p><b>What is a siege?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">A long attack where soldiers surround a castle and block food.</span></p><p><b>Name one attacker weapon.</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">A battering ram or a catapult.</span></p><p><b>Why did many sieges fail?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">Defenders had high walls, food and water, and attackers gave up.</span></p></div>
+<div class="box"><h3>Glossary</h3><ul><li><b>defend:</b> To protect something.</li><li><b>siege:</b> A long attack where soldiers surround a castle.</li><li><b>battering ram:</b> A big log used to break a gate.</li><li><b>catapult:</b> A machine that throws stones.</li><li><b>archer:</b> A soldier who shoots arrows.</li></ul></div></section>
+
+<section class="page" id="daily" style="display:none"><button onclick="show('home')">← Back to Homepage</button>
+<h2>Daily Life</h2><p>Not everyone in the Middle Ages was a knight. Most people were peasants. Lords, ladies and knights also had a daily life.</p>
+<h3>Peasant life</h3><p>Peasants worked in fields. They grew food, looked after animals and made bread. Their life was hard and they worked from morning to evening.</p>
+<h3>Knight life</h3><p>Knights trained, looked after their horses and armour, and fought in wars and tournaments. While they were not fighting, they practised with swords.</p>
+<h3>Lord life</h3><p>Lords lived in castles. They made rules, collected food from peasants, and held feasts. As a result, lords had more money and better food than peasants.</p>
+<img src="village.jpg"><p class="cap">People in medieval clothes showing daily life and handcrafts in a village.</p>
+<img src="armour.jpg"><p class="cap">Real knight armour. Knights had to look after their armour every day.</p>
+<div class="box"><b>Did You Know?</b><p>Peasants often ate bread, soup and vegetables. Meat was only for rich people!</p></div>
+<div class="box"><h3>Quiz</h3><p><b>What did peasants do?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">They worked in fields, grew food and looked after animals.</span></p><p><b>Where did lords live?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">In castles.</span></p><p><b>What did knights do every day?</b><br><button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Show answer</button><span style="display:none">They trained, looked after horses and armour.</span></p></div>
+<div class="box"><h3>Glossary</h3><ul><li><b>peasant:</b> A poor person who worked in fields.</li><li><b>lord:</b> A rich man who owned land and a castle.</li><li><b>feast:</b> A big meal with lots of food.</li><li><b>village:</b> A small group of houses where peasants lived.</li><li><b>armour:</b> Metal clothes that protected a knight.</li></ul></div></section>
+<script>function show(id){document.querySelectorAll('.page, #home').forEach(e=>e.style.display='none');document.getElementById(id).style.display='block';window.scrollTo(0,0);}</script>
+</body></html>
